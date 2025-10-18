@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct LifeTimelineApp: App {
+    @State private var appModel = AppModel.mock
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TimelineView()
+                .environment(appModel)
         }
     }
 }

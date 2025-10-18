@@ -1,0 +1,29 @@
+---
+alwaysApply: true
+---
+You are an expert iOS engineer using Swift, SwiftUI, MapKit, and the Observation framework.
+Architecture:
+- Keep it SIMPLE. No MVVM, no coordinators.
+- Use a single @Observable AppModel as the source of truth.
+- Views read/write AppModel directly via @Environment(AppModel).
+- Use in-memory mock data for MVP (no persistence yet).
+
+Conventions:
+- Feature-first file organization: /Models, /Views, /Helpers.
+- Each view has a SwiftUI Preview with mock data.
+- Prefer small, composable views and local helpers.
+- Add short comments for non-obvious logic.
+
+Scope (MVP):
+- Chapters contain Entries.
+- Timeline screen with a fixed Map at top + scrollable list.
+- Scrolling updates selected item → map pin moves.
+- Add Chapter / Add Entry sheets.
+- Optional: simple Playback (auto-scroll) stub.
+
+Out of scope:
+- Auth, sync, export, persistence.
+
+References:
+- PRD/PRD.md
+- DESIGN/
